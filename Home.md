@@ -10,3 +10,7 @@ Welcome to the ssm_mall wiki!
 [04.前台_商品接口信息](https://github.com/yingxs/ssm_mall/wiki/04.%E5%89%8D%E5%8F%B0_%E5%95%86%E5%93%81%E6%8E%A5%E5%8F%A3%E4%BF%A1%E6%81%AF)
 
 [05.前台_购物车接口文档](https://github.com/yingxs/ssm_mall/wiki/05.%E5%89%8D%E5%8F%B0_%E8%B4%AD%E7%89%A9%E8%BD%A6%E6%8E%A5%E5%8F%A3%E6%96%87%E6%A1%A3)
+
+[06.前台_收货地址接口文档](https://github.com/yingxs/ssm_mall/wiki/06.%E5%89%8D%E5%8F%B0_%E6%94%B6%E8%B4%A7%E5%9C%B0%E5%9D%80%E6%8E%A5%E5%8F%A3%E6%96%87%E6%A1%A3)
+
+[07.前台_支付接口](https://github.com/yingxs/ssm_mall/wiki/07.%E5%89%8D%E5%8F%B0_%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3)
